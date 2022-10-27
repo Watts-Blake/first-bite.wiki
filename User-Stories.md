@@ -28,7 +28,7 @@
   - Hobbies
 
 
-## Viewing Restaurants
+## 2. Viewing Restaurants
 
 ---
 
@@ -74,7 +74,7 @@
    - a button that will take me to other users who like this restaurant to match with
  
 
-## 2. Sending Date Request
+## 3. Sending Date Request
 
 ---
 
@@ -99,7 +99,7 @@
     - Once i click the send button, the date request should be sent
 
 
-## 3. Receiving Date Request 
+## 4. Receiving Date Request 
 
 ---
 
@@ -127,7 +127,24 @@
 
 ---
 
-  ### As a logged i user i should be able to receive a clickable push notification saying my date has been accepted, clicking that notification should take me to that specific date in in my dates of the application!
+  ### As a logged in user i should be able to receive a clickable push notification saying my date has been accepted, clicking that notification should take me to that specific date in in my dates of the application!
 
 #### Acceptance Criteria
+
+ - Once on that specific date page, i should see
+   - A small clickable picture/name of the other user that accepted my date
+     - That picture should redirect me to that users slider profile
+   - Wether or not the original date and time was accepted or a new one was proposed
+   - A log of our messages between each other
+   - A text input area to send messages/gifs/emoji's to that user
+   - In the top right of the screen i should see a small clickable shield icon
+     - Clicking on that shield icon will provide me with options to cancel our date, report and block the other user
+   - If the user accepted my date request but suggested another time, i should see the new time with a yellow background and some ? marks around it
+     - to the right of new time/date i should see a clickable green x to confirm
+       - if the green x is clicked, the time background should change to green and text saying 'its a date' should replace the question marks
+     - to the left i should see a clickable reschedule button
+       - when that button is clicked, it should pop up a calendar of mine and the other users available times and days
+       - it should also allow me to send a message for why i would like to reschedule
+
+
 
