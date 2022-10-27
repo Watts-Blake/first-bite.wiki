@@ -2,7 +2,7 @@
 
 ---
 
-### As an anonymous user, I would like a click a button that will sign me up for this application
+### As an anonymous user, I would like to click a button that will sign me up for this application
 
 #### ACCEPTANCE CRITERIA:
 
