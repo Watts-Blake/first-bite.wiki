@@ -103,7 +103,7 @@
 
 ---
 
-## As a logged in user i should be able to receive push notifications that redirect me to a date request
+### As a logged in user i should be able to receive push notifications that redirect me to a date request
 
 #### Acceptance Criteria
 
@@ -126,3 +126,8 @@
 ## 4. Date being accepted
 
 ---
+
+  ### As a logged i user i should be able to receive a clickable push notification saying my date has been accepted, clicking that notification should take me to that specific date in in my dates of the application!
+
+#### Acceptance Criteria
+
