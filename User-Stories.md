@@ -90,10 +90,10 @@
   - I should be able to swipe right, indicating i would like to send this person a date request
   - I should have a button that would allow me to send a date request as well
    - Once i swipe right or click the date request button i would to be directed to the date request page
-    - The date request page should show a calendar with days that i and the other user are available, days that we are not available should be grayed out
-    - I should be able to click any of the available days
-    - When clicking one of the available days, it should ask me an available time i would like to schedule this date
-    - Once i schedule the time it should ask me if I'm paying, the other user is paying, we are splitting it down the middle, or we decide to leave it up to fate.
+     - The date request page should show a calendar with days that i and the other user are available, days that we are not available should be grayed out
+     - I should be able to click any of the available days
+     - When clicking one of the available days, it should ask me an available time i would like to schedule this date
+     - Once i schedule the time it should ask me if I'm paying, the other user is paying, we are splitting it down the middle, or we decide to leave it up to fate.
     - After choosing a time, i should then be asked to supply a message.
     - Once i have written a message i should see a send button, 
     - Once i click the send button, the date request should be sent
@@ -112,14 +112,14 @@
   - I should also be able to swipe left for no and right for yes
   - After accepting the date request i should be able to see the date and time the other user wanted to go out
   - I should be presented with 2 buttons
-   - One for accepting the proposed date and time
-    -if i accept the proposed date and time, i should now be able to send a message back to this user and the date should be accepted
-   - One for choosing a new date and time
+    - One for accepting the proposed date and time
+    - if i accept the proposed date and time, i should now be able to send a message back to this user and the date should be accepted
+    - One for choosing a new date and time
     - If i choose to select a new time, i should see two buttons
-     - One button for day
-      - If the day button is clicked i should see a calendar with both users available schedules and grayed out days
-     - One button for time
-      - If the time button is clicked i should see available time slots for both users
+      - One button for day
+        - If the day button is clicked i should see a calendar with both users available schedules and grayed out days
+      - One button for time
+        - If the time button is clicked i should see available time slots for both users
      - after proposing a new time i should be able to send a message back to the other user and the date should be accepted without confirmed day/time
 
 
