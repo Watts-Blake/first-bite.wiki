@@ -123,7 +123,7 @@
      - after proposing a new time i should be able to send a message back to the other user and the date should be accepted without confirmed day/time
 
 
-## 4. Date being accepted
+## 5. Date being accepted
 
 ---
 
