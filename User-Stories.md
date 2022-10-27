@@ -73,6 +73,7 @@
    - business hours
    - a button that will take me to other users who like this restaurant to match with
  
+
 ## 2. Sending Date Request
 
 ---
@@ -97,11 +98,13 @@
     - Once i have written a message i should see a send button, 
     - Once i click the send button, the date request should be sent
 
+
 ## 3. Receiving Date Request 
 
 ---
 
 ## As a logged in user i should be able to receive push notifications that redirect me to a date request
+
 #### Acceptance Criteria
 
  - Once I receive a date request I should receive a clickable notification, that notification should bring me to the date request
@@ -110,10 +113,16 @@
   - After accepting the date request i should be able to see the date and time the other user wanted to go out
   - I should be presented with 2 buttons
    - One for accepting the proposed date and time
-    -if i accept the proposed date and time, i should now be able to send a message back to this user
+    -if i accept the proposed date and time, i should now be able to send a message back to this user and the date should be accepted
    - One for choosing a new date and time
     - If i choose to select a new time, i should see two buttons
      - One button for day
       - If the day button is clicked i should see a calendar with both users available schedules and grayed out days
      - One button for time
       - If the time button is clicked i should see available time slots for both users
+     - after proposing a new time i should be able to send a message back to the other user and the date should be accepted without confirmed day/time
+
+
+## 4. Date being accepted
+
+---
