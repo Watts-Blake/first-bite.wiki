@@ -67,21 +67,53 @@
   - I Should be able to see
    - my like status of that restaurant(that is changeable)
    - a picture of that restaurant
+   - price rating
+   - google/yelp review rating (still undecided on which)
    - name of the restaurant
    - business hours
-   - google/yelp review (still undecided on which)
    - a button that will take me to other users who like this restaurant to match with
  
+## 2. Sending Date Request
 
-  ### As a logged in user I want to be able to delete an event that i am hosting from the event page
+---
 
-#### Acceptance Criteria
-
--
-   
+  ### As a logged in user would like to be able to send a date request to another user that likes the same restaurant as me
 
 #### Acceptance Criteria
 
-- I should be able click a button that will delete an event
-  - that button should pop up with a confirmation window that has a clickable button to confirm i want to delete my event
-  - if that confirmation button is clicked it should delete all information about the event
+ - I should be able to view a pool of users that likes a similar restaurant as me.
+  - When viewing a user i should be able to see
+  - their profile info (first name, age, location, photos)
+  - I should be able to tap on the left or right side of the screen to navigate through their photos
+  - I should be able to swipe left to to choose not to send a date and view the next user
+  - I should be able to swipe right, indicating i would like to send this person a date request
+  - I should have a button that would allow me to send a date request as well
+   - Once i swipe right or click the date request button i would to be directed to the date request page
+    - The date request page should show a calendar with days that i and the other user are available, days that we are not available should be grayed out
+    - I should be able to click any of the available days
+    - When clicking one of the available days, it should ask me an available time i would like to schedule this date
+    - Once i schedule the time it should ask me if I'm paying, the other user is paying, we are splitting it down the middle, or we decide to leave it up to fate.
+    - After choosing a time, i should then be asked to supply a message.
+    - Once i have written a message i should see a send button, 
+    - Once i click the send button, the date request should be sent
+
+## 3. Receiving Date Request 
+
+---
+
+## As a logged in user i should be able to receive push notifications that redirect me to a date request
+#### Acceptance Criteria
+
+ - Once I receive a date request I should receive a clickable notification, that notification should bring me to the date request
+  - Once i am on the date request i should be able to see the other persons slider profile with photos, message and a buttons for yes or no
+  - I should also be able to swipe left for no and right for yes
+  - After accepting the date request i should be able to see the date and time the other user wanted to go out
+  - I should be presented with 2 buttons
+   - One for accepting the proposed date and time
+    -if i accept the proposed date and time, i should now be able to send a message back to this user
+   - One for choosing a new date and time
+    - If i choose to select a new time, i should see two buttons
+     - One button for day
+      - If the day button is clicked i should see a calendar with both users available schedules and grayed out days
+     - One button for time
+      - If the time button is clicked i should see available time slots for both users
