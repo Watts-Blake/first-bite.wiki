@@ -21,7 +21,9 @@
 - After filling out those details, i would like to go to the next form page where i can
   - add photos of myself (8)
 
-- After adding photos of myself i would like to be taken to the next form where i can fill out option profile details like
+- After adding photos i would like to be able to add my availablility on every day of the week by the hour
+
+- After updating my availabiltiy i would like to be taken to the next form where i can fill out option profile details like
   - Job Title
   - Height
   - Build Type
@@ -146,5 +148,28 @@
        - when that button is clicked, it should pop up a calendar of mine and the other users available times and days
        - it should also allow me to send a message for why i would like to reschedule
 
+## 5. Calendar
 
+---
 
+  ### As a logged in user i should be able to see a calendar button on my botton navbar
+  - Once i click on this button it should take me to a page where i can see my calendar with previous days grayed off and my upcoming dates
+  - if i have an upcoming date, a small icon of that person image should be displayed on that day with the time we scheduled
+  - each calendar day should be clickable
+    - once clicking on that day it, the day should take over the whole screen showing my dates and availability times for that day
+    - I should also be able to click on that date to take my date with that user
+  - I should also be able to see a clickable settings button in the top right
+    - when clicking that button i should be able to set my availability for upcoming days
+
+## 6. Dates
+
+---
+
+  ### As a logged in user i should be able to see a clickable date icon in my bottom nav bar
+  
+  - Once clicking on that icon it should take me to a list of my dates showing the the most recent ones first
+  - Each Date card should have a picture of that person with there name, date and time of the date and a message button
+  - Clicking on the date will take me to our date screen which will display the date, time, place, photo of the other user, and a message button.
+  - there should be a clickable setting icon in the top right that allows me to change the date time/day or cancel the date
+  - clicking on the users profile picture should take me to their profile
+  - clicking the message button should take me to the messages between that user and i.
