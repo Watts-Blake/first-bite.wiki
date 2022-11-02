@@ -30,7 +30,7 @@
   - Hobbies
 
 
-## 2. Viewing Restaurants
+## 2. Viewing Restaurants Map
 
 ---
 
